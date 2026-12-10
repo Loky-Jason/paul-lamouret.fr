@@ -2,7 +2,7 @@
   var html = '\
   <nav class="navbar">\
     <a href="index.html" class="navbar-brand">\
-      <img src="./uploads/Logo-final-e41I.png" alt="Logo Paul Lamouret">\
+      <img src="./uploads/Logo-final-e41I.webp" alt="Logo Paul Lamouret" width="262" height="307">\
       <span class="navbar-brand-name">Paul Lamouret</span>\
     </a>\
     <ul class="navbar-menu">\

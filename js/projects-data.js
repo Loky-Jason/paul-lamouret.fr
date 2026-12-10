@@ -38,7 +38,7 @@ const PROJECTS_DATA = [
     year: '2024',
     role: 'Producer · Directeur Créatif',
     tools: 'Unreal Engine 5 · Photoshop',
-    heroImage: './uploads/BrokenTimepiece_hero.png',
+    heroImage: './uploads/BrokenTimepiece_hero.webp',
     description: 'Survival horror psychologique — incarnez un personnage amnésique et progressez par l\'exploration et la résolution d\'énigmes.',
     content: [
       {
@@ -47,7 +47,7 @@ const PROJECTS_DATA = [
       },
       {
         type: 'image',
-        src: './uploads/BrokenTimepiece_hero.png',
+        src: './uploads/BrokenTimepiece_hero.webp',
         caption: 'The Broken Timepiece — Direction Artistique'
       },
       {
@@ -74,7 +74,7 @@ const PROJECTS_DATA = [
     year: '2023',
     role: 'Chef de Projet · Motion Designer',
     tools: 'After Effects · Premiere Pro',
-    heroImage: './uploads/Conference-TEDx-7MRl.png',
+    heroImage: './uploads/Conference-TEDx-7MRl.webp',
     description: 'Conférence inspirée des codes TEDx — Les métavers peuvent-ils transformer notre conception du télétravail ?',
     content: [
       {
@@ -83,7 +83,7 @@ const PROJECTS_DATA = [
       },
       {
         type: 'image',
-        src: './uploads/Conference-TEDx-7MRl.png',
+        src: './uploads/Conference-TEDx-7MRl.webp',
         caption: 'Conférence — Les Métavers et le Télétravail'
       },
       {
@@ -107,7 +107,7 @@ const PROJECTS_DATA = [
     year: '2023',
     role: 'UI/UX Designer · Chef de Projet',
     tools: 'Figma · Illustrator · After Effects',
-    heroImage: './uploads/PixelWear_hero.png',
+    heroImage: './uploads/PixelWear_hero.webp',
     description: 'Plateforme e-commerce permettant de créer, d\'échanger et de vendre des tenues numériques pour avatars dans les métavers.',
     content: [
       {
@@ -117,9 +117,9 @@ const PROJECTS_DATA = [
       {
         type: 'gallery',
         images: [
-          { src: './uploads/Moodboard_PixelWear.png',  caption: 'Pixelwear — Moodboard' },
-          { src: './uploads/PixealWear--portfolio-paul-lamouret-4ulj.png', caption: 'Pixelwear — Vue 1' },
-          { src: './uploads/PixealWear2--portfolio-paul-lamouret-wVlI.png', caption: 'Pixelwear — Vue finale' }
+          { src: './uploads/Moodboard_PixelWear.webp',  caption: 'Pixelwear — Moodboard' },
+          { src: './uploads/PixealWear--portfolio-paul-lamouret-4ulj.webp', caption: 'Pixelwear — Vue 1' },
+          { src: './uploads/PixealWear2--portfolio-paul-lamouret-wVlI.webp', caption: 'Pixelwear — Vue finale' }
         ]
       },
       {
@@ -143,7 +143,7 @@ const PROJECTS_DATA = [
     year: '2021',
     role: 'Réalisateur · Motion Designer',
     tools: 'After Effects · Premiere Pro',
-    heroImage: './uploads/E-sentielle-blog-portflio---paul-lamouret-WKd2.png',
+    heroImage: './uploads/E-sentielle-blog-portflio---paul-lamouret-WKd2.webp',
     description: 'Spot publicitaire pour E-sentiellle, le désodorisant intelligent qui diffuse les parfums de votre choix selon votre mode de vie.',
     content: [
       {
@@ -152,7 +152,7 @@ const PROJECTS_DATA = [
       },
       {
         type: 'image',
-        src: './uploads/E-sentielle-blog-portflio---paul-lamouret-WKd2.png',
+        src: './uploads/E-sentielle-blog-portflio---paul-lamouret-WKd2.webp',
         caption: 'E-sentiellle — Spot Publicitaire'
       },
       {
@@ -176,7 +176,7 @@ const PROJECTS_DATA = [
     year: '2022',
     role: 'Chef de Projet · UX Designer',
     tools: 'Figma · JavaScript · After Effects',
-    heroImage: './uploads/-120877374-gettyimages-1232608943-jYfw.jpg',
+    heroImage: './uploads/-120877374-gettyimages-1232608943-jYfw.webp',
     description: 'Dispositif retransmettant les émotions d\'un Live Twitch sous la forme d\'emotes en génération procédurale, intégré directement au tchat.',
     content: [
       {
@@ -189,7 +189,7 @@ const PROJECTS_DATA = [
       },
       {
         type: 'image',
-        src: './uploads/-120877374-gettyimages-1232608943-jYfw.jpg',
+        src: './uploads/-120877374-gettyimages-1232608943-jYfw.webp',
         caption: 'Streeemote — Extension Twitch'
       },
       {
@@ -208,7 +208,7 @@ const PROJECTS_DATA = [
     year: '2022',
     role: 'Directeur Artistique',
     tools: 'After Effects · Illustrator · Photoshop',
-    heroImage: './uploads/Banniere-emvd.png',
+    heroImage: './uploads/Banniere-emvd.webp',
     description: 'Campagne 360° transmédia pour la sortie fictive de Ready Player Two — dispositifs DOOH, événement à la Gaîté Lyrique et expérience immersive.',
     content: [
       {
@@ -222,11 +222,11 @@ const PROJECTS_DATA = [
       {
         type: 'gallery',
         images: [
-          { src: './uploads/Moodboard_DOOH.png',       caption: 'Moodboard inspirationnel' },
-          { src: './uploads/Affiche-Metro-1-qHdG.png', caption: 'Affiche Métro — Format 1' },
-          { src: './uploads/Afiche-Metro-2-JxXA.png',  caption: 'Affiche Métro — Format 2' },
-          { src: './uploads/Afiche-Metro-3-tP82.png',  caption: 'Affiche Métro — Format 3' },
-          { src: './uploads/Bornes-Metro-pJ7y.png',    caption: 'Bornes Métro' }
+          { src: './uploads/Moodboard_DOOH.webp',       caption: 'Moodboard inspirationnel' },
+          { src: './uploads/Affiche-Metro-1-qHdG.webp', caption: 'Affiche Métro — Format 1' },
+          { src: './uploads/Afiche-Metro-2-JxXA.webp',  caption: 'Affiche Métro — Format 2' },
+          { src: './uploads/Afiche-Metro-3-tP82.webp',  caption: 'Affiche Métro — Format 3' },
+          { src: './uploads/Bornes-Metro-pJ7y.webp',    caption: 'Bornes Métro' }
         ]
       },
       {
@@ -235,7 +235,7 @@ const PROJECTS_DATA = [
       },
       {
         type: 'text',
-        value: `<div style="margin-top: 40px; padding-top: 40px; border-top: 1px solid var(--grey-light);"><a href="./uploads/files/DOOH_PDF.pdf" download target="_blank" rel="noopener noreferrer" class="detail-link"><span>Télécharger le brief complet (PDF)</span><i class="fas fa-download" style="font-size:9px;"></i></a></div>`
+        value: `<div style="margin-top: 40px; padding-top: 40px; border-top: 1px solid var(--grey-light);"><a href="./uploads/files/DOOH_PDF.pdf" download target="_blank" rel="noopener noreferrer" class="detail-link"><span>Télécharger le brief complet (PDF)</span><i class="fas fa-download" style="font-size:11px;"></i></a></div>`
       }
     ]
   },
@@ -249,7 +249,7 @@ const PROJECTS_DATA = [
     year: '2023',
     role: 'UI/UX Designer · Chef de Projet',
     tools: 'WordPress · Figma · Photoshop',
-    heroImage: './uploads/Mob-e_hero.png',
+    heroImage: './uploads/Mob-e_hero.webp',
     description: 'Plateforme e-commerce éco-responsable réalisée sous WordPress — stratégie de communication, gestion de projet et intégration complète.',
     content: [
       {
@@ -263,11 +263,11 @@ const PROJECTS_DATA = [
       {
         type: 'gallery',
         images: [
-          { src: './uploads/Moodboard_Mob-e.png',        caption: 'Moodboard inspirationnel' },
-          { src: './uploads/Mockup-Insta2-lbtA.png',       caption: 'Mockup Instagram — Format 2' },
-          { src: './uploads/Mockup-Insta-3yKU.png',        caption: 'Mockup Instagram' },
-          { src: './uploads/maquette-Facebook-clBT.png',   caption: 'Maquette Facebook' },
-          { src: './uploads/maquette-twitter-Cptc.png',    caption: 'Maquette Twitter' }
+          { src: './uploads/Moodboard_Mob-e.webp',        caption: 'Moodboard inspirationnel' },
+          { src: './uploads/Mockup-Insta2-lbtA.webp',       caption: 'Mockup Instagram — Format 2' },
+          { src: './uploads/Mockup-Insta-3yKU.webp',        caption: 'Mockup Instagram' },
+          { src: './uploads/maquette-Facebook-clBT.webp',   caption: 'Maquette Facebook' },
+          { src: './uploads/maquette-twitter-Cptc.webp',    caption: 'Maquette Twitter' }
         ]
       },
       {
@@ -276,7 +276,7 @@ const PROJECTS_DATA = [
       },
       {
         type: 'text',
-        value: `<div style="margin-top: 40px; padding-top: 40px; border-top: 1px solid var(--grey-light);"><a href="./uploads/files/Mob-e_PDF.pdf" download target="_blank" rel="noopener noreferrer" class="detail-link"><span>Télécharger le brief complet (PDF)</span><i class="fas fa-download" style="font-size:9px;"></i></a></div>`
+        value: `<div style="margin-top: 40px; padding-top: 40px; border-top: 1px solid var(--grey-light);"><a href="./uploads/files/Mob-e_PDF.pdf" download target="_blank" rel="noopener noreferrer" class="detail-link"><span>Télécharger le brief complet (PDF)</span><i class="fas fa-download" style="font-size:11px;"></i></a></div>`
       }
     ]
   },
@@ -290,7 +290,7 @@ const PROJECTS_DATA = [
     year: '2023',
     role: 'DA · Game Designer · Dev Front-end',
     tools: 'Photoshop · Illustrator · HTML · CSS · JavaScript',
-    heroImage: './uploads/BG-Home-N6Eq.png',
+    heroImage: './uploads/BG-Home-N6Eq.webp',
     description: 'JDR basé sur l\'univers de League of Legends — backgrounds, game design et web app front-end réalisés en une semaine de workshop.',
     content: [
       {
@@ -304,11 +304,11 @@ const PROJECTS_DATA = [
       {
         type: 'gallery',
         images: [
-          { src: './uploads/BG-Home-N6Eq.png',      caption: 'Zaun — Vue principale' },
-          { src: './uploads/BG-Piltover-IhT2.png',  caption: 'Piltover' },
-          { src: './uploads/BG-Bar-EHSP.png',        caption: 'The Bar' },
-          { src: './uploads/BG-Zaun-uPQU.png',       caption: 'Zaun City' },
-          { src: './uploads/BG-Home-8Xxa.png',       caption: 'Zaun — Variante' }
+          { src: './uploads/BG-Home-N6Eq.webp',      caption: 'Zaun — Vue principale' },
+          { src: './uploads/BG-Piltover-IhT2.webp',  caption: 'Piltover' },
+          { src: './uploads/BG-Bar-EHSP.webp',        caption: 'The Bar' },
+          { src: './uploads/BG-Zaun-uPQU.webp',       caption: 'Zaun City' },
+          { src: './uploads/BG-Home-8Xxa.webp',       caption: 'Zaun — Variante' }
         ]
       },
       {
@@ -327,7 +327,7 @@ const PROJECTS_DATA = [
     year: '2021',
     role: 'Graphiste · Directeur Artistique',
     tools: 'InDesign · Illustrator · Photoshop',
-    heroImage: './uploads/Langage-Integration-Portfolio-Paul-LAMOURET-Ia1m.jpg',
+    heroImage: './uploads/Langage-Integration-Portfolio-Paul-LAMOURET-Ia1m.webp',
     description: 'Refonte complète de la charte graphique de l\'association Langage & Intégration — APAJH : logo, déclinaisons et papeterie pour 7 établissements.',
     content: [
       {
@@ -339,13 +339,13 @@ const PROJECTS_DATA = [
       {
         type: 'gallery',
         images: [
-          { src: './uploads/Langage-Integration-Portfolio-Paul-LAMOURET-Ia1m.jpg', caption: 'Vue d\'ensemble' },
-          { src: './uploads/Charte-Graphique-Page-04-3FXu.jpg', caption: 'Page 04' },
-          { src: './uploads/Charte-Graphique-Page-06-QW5F.jpg', caption: 'Page 06' },
-          { src: './uploads/Charte-Graphique-Page-08-lldt.jpg', caption: 'Page 08' },
-          { src: './uploads/Charte-Graphique-Page-09-d7Y0.jpg', caption: 'Page 09' },
-          { src: './uploads/Charte-Graphique-Page-10-u9U1.jpg', caption: 'Page 10' },
-          { src: './uploads/Charte-Graphique-Page-11-8tLO.jpg', caption: 'Page 11' }
+          { src: './uploads/Langage-Integration-Portfolio-Paul-LAMOURET-Ia1m.webp', caption: 'Vue d\'ensemble' },
+          { src: './uploads/Charte-Graphique-Page-04-3FXu.webp', caption: 'Page 04' },
+          { src: './uploads/Charte-Graphique-Page-06-QW5F.webp', caption: 'Page 06' },
+          { src: './uploads/Charte-Graphique-Page-08-lldt.webp', caption: 'Page 08' },
+          { src: './uploads/Charte-Graphique-Page-09-d7Y0.webp', caption: 'Page 09' },
+          { src: './uploads/Charte-Graphique-Page-10-u9U1.webp', caption: 'Page 10' },
+          { src: './uploads/Charte-Graphique-Page-11-8tLO.webp', caption: 'Page 11' }
         ]
       },
       {
@@ -366,7 +366,7 @@ const PROJECTS_DATA = [
     year: '2021',
     role: 'Motion Designer · Réalisateur',
     tools: 'After Effects · Premiere Pro · Photoshop',
-    heroImage: './uploads/R2D2-Black-Star-afGs.png',
+    heroImage: './uploads/R2D2-Black-Star-afGs.webp',
     description: 'Trailer motion design 3D pour la nouvelle série Disney+ R2D2: Beyond the Black Star.',
     content: [
       {
@@ -375,7 +375,7 @@ const PROJECTS_DATA = [
       },
       {
         type: 'image',
-        src: './uploads/R2D2-Black-Star-afGs.png',
+        src: './uploads/R2D2-Black-Star-afGs.webp',
         caption: 'R2D2 — Beyond the Black Star'
       },
       {
@@ -399,7 +399,7 @@ const PROJECTS_DATA = [
     year: '2023',
     role: 'Producer · Directeur Créatif',
     tools: 'Unity · Photoshop · Illustrator',
-    heroImage: './uploads/Reliquia_hero.png',
+    heroImage: './uploads/Reliquia_hero.webp',
     description: 'Jeu d\'aventure et d\'énigmes développé par The Project — incarnez William Winchester et percez le mystère de la Pierre de l\'Immortalité.',
     content: [
       {
@@ -408,7 +408,7 @@ const PROJECTS_DATA = [
       },
       {
         type: 'image',
-        src: './uploads/Reliquia_hero.png',
+        src: './uploads/Reliquia_hero.webp',
         caption: 'Reliquia — The Immortality Stone'
       },
       {
@@ -440,7 +440,7 @@ const PROJECTS_DATA = [
     year: '2021',
     role: 'Motion Designer',
     tools: 'After Effects · Illustrator',
-    heroImage: './uploads/Beastars_project.png',
+    heroImage: './uploads/Beastars_project.webp',
     description: 'Animation kinetic typographie de 1:30 min sur la chanson Wildside de l\'anime Beastars',
     content: [
       {
@@ -468,7 +468,7 @@ const PROJECTS_DATA = [
     year: '2019',
     role: 'Réalisateur · Monteur',
     tools: 'Premiere Pro · After Effects',
-    heroImage: './uploads/Un-Dimanche-de-Trop-gTzq.png',
+    heroImage: './uploads/Un-Dimanche-de-Trop-gTzq.webp',
     description: 'Court-métrage réalisé dans le cadre d\'un projet académique.',
     content: [
       {
@@ -477,7 +477,7 @@ const PROJECTS_DATA = [
       },
       {
         type: 'image',
-        src: './uploads/Un-Dimanche-de-Trop-gTzq.png',
+        src: './uploads/Un-Dimanche-de-Trop-gTzq.webp',
         caption: 'Un Dimanche de Trop'
       },
       {
@@ -503,7 +503,7 @@ const PROJECTS_DATA = [
     year: '2020',
     role: 'Réalisateur · Motion Designer',
     tools: 'Premiere Pro · After Effects',
-    heroImage: './uploads/La-pelure-voulant-devenir-un-potage-Action-Pepin-Jet1.png',
+    heroImage: './uploads/La-pelure-voulant-devenir-un-potage-Action-Pepin-Jet1.webp',
     description: 'Campagne de sensibilisation au zéro déchet dans la gastronomie française — réalisée en 1 mois.',
     content: [
       {
@@ -516,7 +516,7 @@ const PROJECTS_DATA = [
       },
       {
         type: 'image',
-        src: './uploads/La-pelure-voulant-devenir-un-potage-Action-Pepin-Jet1.png',
+        src: './uploads/La-pelure-voulant-devenir-un-potage-Action-Pepin-Jet1.webp',
         caption: 'Action Pépin — Spot Publicitaire'
       },
       {
@@ -540,7 +540,7 @@ const PROJECTS_DATA = [
     year: '2022',
     role: 'Monteur · Motion Designer',
     tools: 'Premiere Pro · After Effects',
-    heroImage: './uploads/FineMakers_card.png',
+    heroImage: './uploads/FineMakers_card.webp',
     description: 'Montage vidéo et animation motion design pour Fine Makers, agence parisienne spécialisée en développement complet de marques beauté et parfums.',
     content: [
       {
@@ -572,7 +572,7 @@ const PROJECTS_DATA = [
     year: '2023',
     role: 'Monteur',
     tools: 'Premiere Pro',
-    heroImage: './uploads/LSA_background.png',
+    heroImage: './uploads/LSA_background.webp',
     description: 'Trilogie sensorielle — terre, mer, air — montage du film publicitaire et making-of complet.',
     content: [
       {
@@ -609,7 +609,7 @@ const PROJECTS_DATA = [
     year: '2021',
     role: 'Monteur Concert · Finition Post-Production',
     tools: 'Premiere Pro · After Effects',
-    heroImage: './uploads/MarvelR_hero.png',
+    heroImage: './uploads/MarvelR_hero.webp',
     description: 'Montage complet du concert Gaëtan Roussel + retouches et finalisations du spot MG MARVEL R.',
     content: [
       {
@@ -650,7 +650,7 @@ const PROJECTS_DATA = [
     year: '2023',
     role: 'Monteur · Motion Designer',
     tools: 'Premiere Pro · After Effects · Instagram Reels',
-    heroImage: './uploads/VillageGastronomique.png',
+    heroImage: './uploads/VillageGastronomique.webp',
     description: 'Reportage vidéo et gestion des réseaux sociaux pour l\'événement Village Gastronomique.',
     content: [
       {
@@ -678,7 +678,7 @@ const PROJECTS_DATA = [
     year: '2026',
     role: 'Chef de Projet',
     tools: 'WebGL · Three.js',
-    heroImage: './uploads/WebGL_hero.png',
+    heroImage: './uploads/WebGL_hero.webp',
     description: 'Pilotage du développement d\'une expérience web immersive en WebGL pour une Maison de luxe — en binôme.',
     content: [
       {
@@ -701,7 +701,7 @@ const PROJECTS_DATA = [
     year: '2025',
     role: 'Chef de Projet',
     tools: 'Application Web · Mobile',
-    heroImage: './uploads/Application_hero.png',
+    heroImage: './uploads/Application_hero.webp',
     description: 'Chef de Projet sur une application digitale horlogère pour une Maison de prestige — en binôme.',
     content: [
       {
@@ -720,7 +720,7 @@ const PROJECTS_DATA = [
     year: '2024',
     role: 'Chef de Projet · Suivi & Relation Client',
     tools: 'Unreal Engine 5 · Fichiers Source 3D',
-    heroImage: './uploads/JumeauNumerique_hero.png',
+    heroImage: './uploads/JumeauNumerique_hero.webp',
     description: 'Pilotage complet de la création d\'une expérience immersive d\'une pièce d\'exception sur Unreal Engine.',
     content: [
       {
