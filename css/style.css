@@ -2451,3 +2451,7 @@ h3:not(:where(.timeline-item-pro *, .expertise-block *)):hover {
 .services-grid .section-eyebrow,
 .service-item.is-primary .service-item-title,
 .service-item-header i { color: var(--accent-red); }
+
+/* Précision demandée : titres des prestations en rouge orangé, seule l'étiquette du hero reste dorée */
+.service-item-title { color: var(--accent-red); }
+.hero-label { color: var(--gold-light); }
