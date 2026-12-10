@@ -47,8 +47,11 @@
   <link rel="icon" type="image/png" href="./uploads/Logo-final-e41I.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@200;300;400;600&family=Roboto:wght@100;300;400;500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" integrity="sha384-/o6I2CkkWC//PSjvWC/eYN7l3xM3tJm8ZzVkCOfp//W05QcE3mlGskpoHB6XqI+B" crossorigin="anonymous">
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@200;300;400;600&family=Roboto:wght@100;300;400;500&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+  <noscript><link href="https://fonts.googleapis.com/css2?family=Oswald:wght@200;300;400;600&family=Roboto:wght@100;300;400;500&display=swap" rel="stylesheet"></noscript>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" integrity="sha384-/o6I2CkkWC//PSjvWC/eYN7l3xM3tJm8ZzVkCOfp//W05QcE3mlGskpoHB6XqI+B" crossorigin="anonymous" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"></noscript>
+  <link rel="preload" as="image" href="./uploads/Home_hero.webp" fetchpriority="high">
   <link rel="stylesheet" href="./css/style.css?v=1.0">
   <!-- Schema.org — Graphe principal (WebSite + Person + Organization) -->
   <script type="application/ld+json">
@@ -169,7 +172,7 @@
   <script src="./js/load-navbar.js?v=1.0"></script>
 
   <!-- ========== HERO ========== -->
-  <section class="hero fade-in" data-parallax style="background-image: url('./uploads/Home_hero.png');">
+  <section class="hero fade-in" data-parallax style="background-image: url('./uploads/Home_hero.webp');">
     <div class="hero-content">
       <span class="hero-label">Portfolio — Paris</span>
       <h1 class="hero-title fade-in">Paul<br>Lamouret</h1>
@@ -183,7 +186,7 @@
       <div class="services-grid">
 
         <div>
-          <img src="./uploads/Creative-6zF8.png" alt="Créatif" class="services-image">
+          <img src="./uploads/Creative-6zF8.webp" alt="Créatif" class="services-image" width="1024" height="1024" loading="lazy" decoding="async">
         </div>
 
         <div>
@@ -194,7 +197,7 @@
 
             <div class="service-item fade-in">
               <div class="service-item-header">
-                <img src="./uploads/Web-7pFN.png" alt="">
+                <img src="./uploads/Web-7pFN.webp" alt="" width="161" height="160" loading="lazy" decoding="async">
                 <span class="service-item-title">Web &amp; Digital</span>
               </div>
               <p>InDesign, Photoshop &amp; Illustrator sont mes logiciels de prédilection.</p>
@@ -202,7 +205,7 @@
 
             <div class="service-item fade-in">
               <div class="service-item-header">
-                <img src="./uploads/Video-pbIC.png" alt="">
+                <img src="./uploads/Video-pbIC.webp" alt="" width="210" height="161" loading="lazy" decoding="async">
                 <span class="service-item-title">Vidéo &amp; Motion Design</span>
               </div>
               <p>Spécialisé dans le montage vidéo sur le Brand Content.</p>
@@ -210,7 +213,7 @@
 
             <div class="service-item fade-in">
               <div class="service-item-header">
-                <img src="./uploads/Game-I3lt.png" alt="">
+                <img src="./uploads/Game-I3lt.webp" alt="" width="160" height="159" loading="lazy" decoding="async">
                 <span class="service-item-title">Développement Jeu Vidéo</span>
               </div>
               <p>Directeur Créatif et Producer de jeux vidéo indépendants.</p>
@@ -240,7 +243,7 @@
   </section>
 
   <!-- ========== GAME DEV CTA ========== -->
-  <section class="gamedev-cta" style="background-image: url('./uploads/Banniere_GameDev.png');">
+  <section class="gamedev-cta" style="background-image: url('./uploads/Banniere_GameDev.webp');">
     <div class="gamedev-cta-content">
       <span class="section-eyebrow">Univers Créatif</span>
       <h2 class="gamedev-cta-title">Game Dev</h2>

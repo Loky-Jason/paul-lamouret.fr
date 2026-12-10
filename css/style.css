@@ -41,7 +41,7 @@ body {
   -webkit-font-smoothing: antialiased;
   overflow-x: hidden;
 }
-img { max-width: 100%; display: block; }
+img { max-width: 100%; height: auto; display: block; }
 a { text-decoration: none; color: inherit; }
 ul { list-style: none; }
 
@@ -543,7 +543,8 @@ ul { list-style: none; }
   margin-bottom: 8px;
 }
 
-.about-intro-left h3 {
+.about-intro-left .about-role {
+  margin: 0;
   font-size: 11px;
   font-weight: 300;
   letter-spacing: 3px;
@@ -634,7 +635,7 @@ ul { list-style: none; }
   margin-bottom: 6px;
 }
 
-.timeline-item-pro h4 {
+.timeline-item-pro :is(h3, h4) {
   font-family: var(--font-display);
   font-size: 13px;
   font-weight: 400;
@@ -652,7 +653,7 @@ ul { list-style: none; }
   line-height: 1.5;
 }
 
-.timeline-item-pro:hover h4 {
+.timeline-item-pro:hover :is(h3, h4) {
   color: var(--gold);
 }
 
@@ -736,7 +737,7 @@ ul { list-style: none; }
   box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
 }
 
-.expertise-block h4 {
+.expertise-block :is(h3, h4) {
   font-family: var(--font-display);
   font-size: 14px;
   font-weight: 400;
@@ -1938,8 +1939,8 @@ ul { list-style: none; }
 
 /* HOVER EFFECTS — GLOW */
 .btn:hover,
-.timeline-item-pro:hover h4,
-.expertise-block:hover h4 {
+.timeline-item-pro:hover :is(h3, h4),
+.expertise-block:hover :is(h3, h4) {
   text-shadow: 0 0 8px rgba(217, 160, 15, 0.15);
 }
 
@@ -1952,7 +1953,7 @@ h3 {
 
 h1:hover,
 h2:hover,
-h3:hover {
+h3:not(:where(.timeline-item-pro *, .expertise-block *)):hover {
   letter-spacing: calc(var(--letter-spacing, 0.1em) + 0.08em);
 }
 
@@ -2104,11 +2105,11 @@ h3:hover {
   /* About responsive */
   .about-intro-grid { padding: 55px 16px; }
   .about-intro-left h1 { font-size: clamp(26px, 4vw, 40px); }
-  .about-intro-left h3 { font-size: 10px; }
+  .about-intro-left .about-role { font-size: 10px; }
   .about-intro-left p { font-size: 11px; }
   .timeline-title { font-size: 9px; letter-spacing: 3px; }
   .timeline-period { font-size: 10px; }
-  .timeline-item-pro h4 { font-size: 12px; }
+  .timeline-item-pro :is(h3, h4) { font-size: 12px; }
   .timeline-track-vertical { gap: 24px; padding-left: 14px; }
   .timeline-item-pro { padding-left: 18px; }
   .timeline-item-pro::before { left: -20px; }
@@ -2284,3 +2285,30 @@ h3:hover {
     text-align: center;
   }
 }
+
+/* =============================================
+   CONTRASTE WCAG AA (audit Lighthouse) — texte sur fond clair / sombre
+   ============================================= */
+:root { --gold-text: #8a5e00; --grey-text-aa: #6b6a67; }
+.projects-header .section-eyebrow,
+.about-intro-left .section-eyebrow,
+.about-intro-left h1,
+.timeline-title,
+.filter-btn.active,
+.filter-btn:hover { color: var(--gold-text); }
+.about-intro-left .about-role,
+.filter-btn { color: var(--grey-text-aa); }
+.footer-social-link span { color: rgba(255, 255, 255, 0.72); }
+.footer-social-link:hover span { color: var(--gold); }
+.footer-bottom span { color: rgba(255, 255, 255, 0.62); }
+
+/* Pagination, galerie, légendes : gris/or AA sur fond blanc */
+.page-btn,
+.page-btn.page-arrow,
+.detail-back a,
+.detail-caption,
+.gallery-arrow,
+.gallery-counter { color: var(--grey-text-aa); }
+.page-btn.active,
+.page-btn:hover,
+.page-btn.page-arrow:hover { color: var(--gold-text); }
