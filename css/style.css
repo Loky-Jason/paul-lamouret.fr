@@ -2438,3 +2438,16 @@ h3:not(:where(.timeline-item-pro *, .expertise-block *)):hover {
 }
 .legal-page ul { list-style: disc; padding-left: 20px; margin-top: 8px; }
 .legal-page a { color: var(--gold-text); text-decoration: underline; text-underline-offset: 3px; }
+
+/* Retours visuels : lisibilité du hero + accent rouge orangé (charte) sur « Mon activité »
+   #f0371a = rouge de la charte (#e01400 du visuel hero) éclairci pour atteindre 4,5:1 sur #0d0d0d */
+:root { --accent-red: #f0371a; }
+.hero-label,
+.hero-subtitle {
+  color: var(--white);
+  font-weight: 400;
+  text-shadow: 0 0 14px rgba(0, 0, 0, 0.65), 0 1px 2px rgba(0, 0, 0, 0.5);
+}
+.services-grid .section-eyebrow,
+.service-item.is-primary .service-item-title,
+.service-item-header i { color: var(--accent-red); }
