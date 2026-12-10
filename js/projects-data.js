@@ -235,7 +235,7 @@ const PROJECTS_DATA = [
       },
       {
         type: 'text',
-        value: `<div style="margin-top: 40px; padding-top: 40px; border-top: 1px solid var(--grey-light);"><a href="./uploads/files/DOOH_PDF.pdf" download target="_blank" rel="noopener noreferrer" class="detail-link"><span>Télécharger le brief complet (PDF)</span><i class="fas fa-download" style="font-size:9px;"></i></a></div>`
+        value: `<div style="margin-top: 40px; padding-top: 40px; border-top: 1px solid var(--grey-light);"><a href="./uploads/files/DOOH_PDF.pdf" download target="_blank" rel="noopener noreferrer" class="detail-link"><span>Télécharger le brief complet (PDF)</span><i class="fas fa-download" style="font-size:11px;"></i></a></div>`
       }
     ]
   },
@@ -276,7 +276,7 @@ const PROJECTS_DATA = [
       },
       {
         type: 'text',
-        value: `<div style="margin-top: 40px; padding-top: 40px; border-top: 1px solid var(--grey-light);"><a href="./uploads/files/Mob-e_PDF.pdf" download target="_blank" rel="noopener noreferrer" class="detail-link"><span>Télécharger le brief complet (PDF)</span><i class="fas fa-download" style="font-size:9px;"></i></a></div>`
+        value: `<div style="margin-top: 40px; padding-top: 40px; border-top: 1px solid var(--grey-light);"><a href="./uploads/files/Mob-e_PDF.pdf" download target="_blank" rel="noopener noreferrer" class="detail-link"><span>Télécharger le brief complet (PDF)</span><i class="fas fa-download" style="font-size:11px;"></i></a></div>`
       }
     ]
   },
