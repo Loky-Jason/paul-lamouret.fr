@@ -39,7 +39,7 @@ const PROJECTS_DATA = [
     role: 'Producer · Directeur Créatif',
     tools: 'Unreal Engine 5 · Photoshop',
     heroImage: './uploads/BrokenTimepiece_hero.webp',
-    description: 'Survival horror psychologique — incarnez un personnage amnésique et progressez par l\'exploration et la résolution d\'énigmes.',
+    description: 'The Broken Timepiece est un survival horror psychologique. Vous incarnez un personnage amnésique et vous avancez en explorant, en résolvant des énigmes. J\'en suis producer et directeur créatif, sur Unreal Engine 5.',
     content: [
       {
         type: 'text',
@@ -75,7 +75,7 @@ const PROJECTS_DATA = [
     role: 'Chef de Projet · Motion Designer',
     tools: 'After Effects · Premiere Pro',
     heroImage: './uploads/Conference-TEDx-7MRl.webp',
-    description: 'Conférence inspirée des codes TEDx — Les métavers peuvent-ils transformer notre conception du télétravail ?',
+    description: 'Une conférence construite avec les codes des TEDx, autour d\'une question : les métavers peuvent-ils transformer notre conception du télétravail ? J\'ai géré le projet et réalisé les animations.',
     content: [
       {
         type: 'text',
@@ -108,7 +108,7 @@ const PROJECTS_DATA = [
     role: 'UI/UX Designer · Chef de Projet',
     tools: 'Figma · Illustrator · After Effects',
     heroImage: './uploads/PixelWear_hero.webp',
-    description: 'Plateforme e-commerce permettant de créer, d\'échanger et de vendre des tenues numériques pour avatars dans les métavers.',
+    description: 'Pixelwear est une plateforme e-commerce où l\'on crée, échange et vend des tenues numériques pour avatars dans les métavers. J\'y ai travaillé sur l\'UI/UX et la gestion de projet.',
     content: [
       {
         type: 'text',
@@ -144,7 +144,7 @@ const PROJECTS_DATA = [
     role: 'Réalisateur · Motion Designer',
     tools: 'After Effects · Premiere Pro',
     heroImage: './uploads/E-sentielle-blog-portflio---paul-lamouret-WKd2.webp',
-    description: 'Spot publicitaire pour E-sentiellle, le désodorisant intelligent qui diffuse les parfums de votre choix selon votre mode de vie.',
+    description: 'Un spot publicitaire pour E-sentiellle, le désodorisant intelligent qui diffuse les parfums de votre choix selon votre mode de vie. J\'en ai assuré la réalisation et le motion design.',
     content: [
       {
         type: 'text',
@@ -177,7 +177,7 @@ const PROJECTS_DATA = [
     role: 'Chef de Projet · UX Designer',
     tools: 'Figma · JavaScript · After Effects',
     heroImage: './uploads/-120877374-gettyimages-1232608943-jYfw.webp',
-    description: 'Dispositif retransmettant les émotions d\'un Live Twitch sous la forme d\'emotes en génération procédurale, intégré directement au tchat.',
+    description: 'Streeemote retransmet les émotions d\'un live Twitch sous forme d\'emotes en génération procédurale, directement dans le tchat. J\'ai piloté le projet et conçu l\'expérience utilisateur.',
     content: [
       {
         type: 'text',
@@ -209,7 +209,7 @@ const PROJECTS_DATA = [
     role: 'Directeur Artistique',
     tools: 'After Effects · Illustrator · Photoshop',
     heroImage: './uploads/Banniere-emvd.webp',
-    description: 'Campagne 360° transmédia pour la sortie fictive de Ready Player Two — dispositifs DOOH, événement à la Gaîté Lyrique et expérience immersive.',
+    description: 'Une campagne 360° transmédia pour la sortie fictive de Ready Player Two : dispositifs DOOH, événement à la Gaîté Lyrique et expérience immersive. J\'en étais directeur artistique.',
     content: [
       {
         type: 'text',
@@ -250,7 +250,7 @@ const PROJECTS_DATA = [
     role: 'UI/UX Designer · Chef de Projet',
     tools: 'WordPress · Figma · Photoshop',
     heroImage: './uploads/Mob-e_hero.webp',
-    description: 'Plateforme e-commerce éco-responsable réalisée sous WordPress — stratégie de communication, gestion de projet et intégration complète.',
+    description: 'Möb-e est une plateforme e-commerce éco-responsable, réalisée sous WordPress. Stratégie de communication, gestion de projet, UI/UX et intégration complète : j\'ai suivi le projet de bout en bout.',
     content: [
       {
         type: 'text',
@@ -291,7 +291,7 @@ const PROJECTS_DATA = [
     role: 'DA · Game Designer · Dev Front-end',
     tools: 'Photoshop · Illustrator · HTML · CSS · JavaScript',
     heroImage: './uploads/BG-Home-N6Eq.webp',
-    description: 'JDR basé sur l\'univers de League of Legends — backgrounds, game design et web app front-end réalisés en une semaine de workshop.',
+    description: 'Un JDR basé sur l\'univers de League of Legends. En une semaine de workshop, j\'ai réalisé les backgrounds, le game design et la web app front-end.',
     content: [
       {
         type: 'text',
@@ -328,7 +328,7 @@ const PROJECTS_DATA = [
     role: 'Graphiste · Directeur Artistique',
     tools: 'InDesign · Illustrator · Photoshop',
     heroImage: './uploads/Langage-Integration-Portfolio-Paul-LAMOURET-Ia1m.webp',
-    description: 'Refonte complète de la charte graphique de l\'association Langage & Intégration — APAJH : logo, déclinaisons et papeterie pour 7 établissements.',
+    description: 'Une refonte complète de la charte graphique de l\'association Langage & Intégration (APAJH) : logo, déclinaisons et papeterie pour 7 établissements. J\'étais graphiste et directeur artistique.',
     content: [
       {
         type: 'text',
@@ -367,7 +367,7 @@ const PROJECTS_DATA = [
     role: 'Motion Designer · Réalisateur',
     tools: 'After Effects · Premiere Pro · Photoshop',
     heroImage: './uploads/R2D2-Black-Star-afGs.webp',
-    description: 'Trailer motion design 3D pour la nouvelle série Disney+ R2D2: Beyond the Black Star.',
+    description: 'Un trailer en motion design 3D pour la série Disney+ R2D2: Beyond the Black Star. J\'en ai assuré la réalisation et le motion design.',
     content: [
       {
         type: 'text',
@@ -400,7 +400,7 @@ const PROJECTS_DATA = [
     role: 'Producer · Directeur Créatif',
     tools: 'Unity · Photoshop · Illustrator',
     heroImage: './uploads/Reliquia_hero.webp',
-    description: 'Jeu d\'aventure et d\'énigmes développé par The Project — incarnez William Winchester et percez le mystère de la Pierre de l\'Immortalité.',
+    description: 'Reliquia est un jeu d\'aventure et d\'énigmes développé par The Project. Vous incarnez William Winchester et vous percez le mystère de la Pierre de l\'Immortalité. J\'en suis producer et directeur créatif.',
     content: [
       {
         type: 'text',
@@ -441,7 +441,7 @@ const PROJECTS_DATA = [
     role: 'Motion Designer',
     tools: 'After Effects · Illustrator',
     heroImage: './uploads/Beastars_project.webp',
-    description: 'Animation kinetic typographie de 1:30 min sur la chanson Wildside de l\'anime Beastars',
+    description: 'Une animation en kinetic typography de 1 min 30 sur Wildside, la chanson de l\'anime Beastars. J\'ai réalisé le motion design.',
     content: [
       {
         type: 'text',
@@ -469,7 +469,7 @@ const PROJECTS_DATA = [
     role: 'Réalisateur · Monteur',
     tools: 'Premiere Pro · After Effects',
     heroImage: './uploads/Un-Dimanche-de-Trop-gTzq.webp',
-    description: 'Court-métrage réalisé dans le cadre d\'un projet académique.',
+    description: 'Un court-métrage réalisé dans le cadre d\'un projet académique. J\'en ai assuré la réalisation et le montage.',
     content: [
       {
         type: 'text',
@@ -504,7 +504,7 @@ const PROJECTS_DATA = [
     role: 'Réalisateur · Motion Designer',
     tools: 'Premiere Pro · After Effects',
     heroImage: './uploads/La-pelure-voulant-devenir-un-potage-Action-Pepin-Jet1.webp',
-    description: 'Campagne de sensibilisation au zéro déchet dans la gastronomie française — réalisée en 1 mois.',
+    description: 'Une campagne de sensibilisation au zéro déchet dans la gastronomie française, réalisée en un mois. J\'en ai assuré la réalisation et le motion design.',
     content: [
       {
         type: 'text',
@@ -541,7 +541,7 @@ const PROJECTS_DATA = [
     role: 'Monteur · Motion Designer',
     tools: 'Premiere Pro · After Effects',
     heroImage: './uploads/FineMakers_card.webp',
-    description: 'Montage vidéo et animation motion design pour Fine Makers, agence parisienne spécialisée en développement complet de marques beauté et parfums.',
+    description: 'Du montage vidéo et de l\'animation motion design pour Fine Makers, agence parisienne spécialisée dans le développement complet de marques beauté et parfums.',
     content: [
       {
         type: 'text',
@@ -573,7 +573,7 @@ const PROJECTS_DATA = [
     role: 'Monteur',
     tools: 'Premiere Pro',
     heroImage: './uploads/LSA_background.webp',
-    description: 'Trilogie sensorielle — terre, mer, air — montage du film publicitaire et making-of complet.',
+    description: 'Une trilogie sensorielle autour de la terre, de la mer et de l\'air. J\'ai monté le film publicitaire ainsi que le making-of complet.',
     content: [
       {
         type: 'text',
@@ -610,7 +610,7 @@ const PROJECTS_DATA = [
     role: 'Monteur Concert · Finition Post-Production',
     tools: 'Premiere Pro · After Effects',
     heroImage: './uploads/MarvelR_hero.webp',
-    description: 'Montage complet du concert Gaëtan Roussel + retouches et finalisations du spot MG MARVEL R.',
+    description: 'J\'ai monté le concert complet de Gaëtan Roussel, puis participé aux retouches et aux finalisations du spot MG MARVEL R.',
     content: [
       {
         type: 'text',
@@ -651,7 +651,7 @@ const PROJECTS_DATA = [
     role: 'Monteur · Motion Designer',
     tools: 'Premiere Pro · After Effects · Instagram Reels',
     heroImage: './uploads/VillageGastronomique.webp',
-    description: 'Reportage vidéo et gestion des réseaux sociaux pour l\'événement Village Gastronomique.',
+    description: 'Un reportage vidéo et la gestion des réseaux sociaux pour l\'événement Village Gastronomique. J\'ai fait le montage et le motion design, y compris pour les Reels Instagram.',
     content: [
       {
         type: 'text',
@@ -679,7 +679,7 @@ const PROJECTS_DATA = [
     role: 'Chef de Projet',
     tools: 'WebGL · Three.js',
     heroImage: './uploads/WebGL_hero.webp',
-    description: 'Pilotage du développement d\'une expérience web immersive en WebGL pour une Maison de luxe — en binôme.',
+    description: 'J\'ai piloté, en binôme, le développement d\'une expérience web immersive en WebGL pour une Maison de luxe. Le projet repose sur WebGL et Three.js.',
     content: [
       {
         type: 'text',
@@ -702,7 +702,7 @@ const PROJECTS_DATA = [
     role: 'Chef de Projet',
     tools: 'Application Web · Mobile',
     heroImage: './uploads/Application_hero.webp',
-    description: 'Chef de Projet sur une application digitale horlogère pour une Maison de prestige — en binôme.',
+    description: 'J\'étais chef de projet, en binôme, sur une application digitale horlogère pour une Maison de prestige. Elle existe en version web et mobile.',
     content: [
       {
         type: 'text',
@@ -721,7 +721,7 @@ const PROJECTS_DATA = [
     role: 'Chef de Projet · Suivi & Relation Client',
     tools: 'Unreal Engine 5 · Fichiers Source 3D',
     heroImage: './uploads/JumeauNumerique_hero.webp',
-    description: 'Pilotage complet de la création d\'une expérience immersive d\'une pièce d\'exception sur Unreal Engine.',
+    description: 'J\'ai piloté la création complète d\'une expérience immersive autour d\'une pièce d\'exception, sur Unreal Engine 5. Mon rôle couvrait aussi le suivi et la relation client.',
     content: [
       {
         type: 'text',
