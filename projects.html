@@ -7,7 +7,6 @@
   <meta name="description" content="Tous les projets de Paul Lamouret — web/digital, vidéo, motion design, infographie et jeu vidéo. Micro-entrepreneur en Île-de-France.">
   <link rel="canonical" href="https://www.paul-lamouret.fr/projects.html">
   <!-- Google tag (gtag.js) — Consent Mode v2 (RGPD / CNIL) -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-K46004C3VR"></script>
   <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
@@ -29,7 +28,7 @@
   } catch (e) {}
 
   gtag('js', new Date());
-  gtag('config', 'G-K46004C3VR', { 'anonymize_ip': true });
+  gtag('config', 'G-K46004C3VR');
   </script>
   <!-- Open Graph -->
   <meta property="og:type"        content="website">
@@ -48,7 +47,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@200;300;400;600&family=Roboto:wght@100;300;400;500&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
   <noscript><link href="https://fonts.googleapis.com/css2?family=Oswald:wght@200;300;400;600&family=Roboto:wght@100;300;400;500&display=swap" rel="stylesheet"></noscript>
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" integrity="sha384-/o6I2CkkWC//PSjvWC/eYN7l3xM3tJm8ZzVkCOfp//W05QcE3mlGskpoHB6XqI+B" crossorigin="anonymous" media="print" onload="this.media='all'">
-  <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"></noscript>
+  <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" integrity="sha384-/o6I2CkkWC//PSjvWC/eYN7l3xM3tJm8ZzVkCOfp//W05QcE3mlGskpoHB6XqI+B" crossorigin="anonymous"></noscript>
   <link rel="stylesheet" href="./css/style.css?v=1.1">
   <!-- Schema.org — Collection de projets -->
   <script type="application/ld+json">
@@ -326,8 +325,8 @@
     const emptyMsg = document.getElementById('projects-empty');
 
     // Charger la page et le filtre depuis localStorage
-    let activeFilter = localStorage.getItem('projectFilter') || 'tous';
-    let currentPage = parseInt(localStorage.getItem('projectPage')) || 1;
+    let activeFilter = lsGet('projectFilter') || 'tous';
+    let currentPage = parseInt(lsGet('projectPage')) || 1;
 
     function getFiltered() {
       if (activeFilter === 'tous') return allCards;
@@ -396,8 +395,8 @@
         btn.classList.add('active');
         activeFilter = btn.dataset.filter;
         currentPage = 1;
-        localStorage.setItem('projectFilter', activeFilter);
-        localStorage.setItem('projectPage', currentPage);
+        lsSet('projectFilter', activeFilter);
+        lsSet('projectPage', currentPage);
         render();
       });
     });
@@ -416,9 +415,9 @@
         const id = card.dataset.id;
         if (id) {
           // Sauvegarder la page, le filtre, et la source avant de naviguer
-          localStorage.setItem('projectPage', currentPage);
-          localStorage.setItem('projectFilter', activeFilter);
-          localStorage.setItem('projectSource', 'projects');
+          lsSet('projectPage', currentPage);
+          lsSet('projectFilter', activeFilter);
+          lsSet('projectSource', 'projects');
           window.location.href = 'project-detail.html?id=' + id;
         }
       });

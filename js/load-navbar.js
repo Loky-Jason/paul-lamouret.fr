@@ -48,3 +48,7 @@
     });
   }
 })();
+
+// Accès localStorage défensif (mode privé / cookies bloqués) — utilisé par projects, games, project-detail
+window.lsGet = function (k) { try { return localStorage.getItem(k); } catch (e) { return null; } };
+window.lsSet = function (k, v) { try { localStorage.setItem(k, v); } catch (e) { /* silencieux */ } };
