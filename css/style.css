@@ -2462,4 +2462,6 @@ h3:not(:where(.timeline-item-pro *, .expertise-block *)):hover {
     min-height: calc(100svh - var(--navbar-h));
     background-position: 47% top;
   }
+  /* Le contact reste accessible via le menu : un seul bouton sur téléphone */
+  .hero-cta-contact { display: none; }
 }
