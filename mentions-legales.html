@@ -12,10 +12,9 @@
   <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@200;300;400;600&family=Roboto:wght@100;300;400;500&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
   <noscript><link href="https://fonts.googleapis.com/css2?family=Oswald:wght@200;300;400;600&family=Roboto:wght@100;300;400;500&display=swap" rel="stylesheet"></noscript>
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" integrity="sha384-/o6I2CkkWC//PSjvWC/eYN7l3xM3tJm8ZzVkCOfp//W05QcE3mlGskpoHB6XqI+B" crossorigin="anonymous" media="print" onload="this.media='all'">
-  <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"></noscript>
+  <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" integrity="sha384-/o6I2CkkWC//PSjvWC/eYN7l3xM3tJm8ZzVkCOfp//W05QcE3mlGskpoHB6XqI+B" crossorigin="anonymous"></noscript>
   <link rel="stylesheet" href="./css/style.css?v=1.1">
   <!-- Google tag (gtag.js) — Consent Mode v2 (RGPD / CNIL) -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-K46004C3VR"></script>
   <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
@@ -37,7 +36,7 @@
   } catch (e) {}
 
   gtag('js', new Date());
-  gtag('config', 'G-K46004C3VR', { 'anonymize_ip': true });
+  gtag('config', 'G-K46004C3VR');
   </script>
   </head>
 <body>
@@ -74,7 +73,7 @@
         à leurs propriétaires respectifs. Toute reproduction sans autorisation préalable est interdite.
       </p>
 
-      <h2>Données personnelles</h2>
+      <h2 id="donnees">Données personnelles</h2>
       <p>
         Le formulaire de contact collecte votre nom, votre adresse e-mail et votre message, uniquement pour
         répondre à votre demande. Ces données sont transmises via le service Formspree, qui achemine le
@@ -88,9 +87,16 @@
 
       <h2>Cookies et mesure d'audience</h2>
       <p>
-        Le site utilise Google Analytics (adresse IP anonymisée) pour mesurer sa fréquentation. Aucun cookie de
-        mesure d'audience n'est déposé avant votre accord, donné ou refusé via le bandeau affiché à votre première
-        visite. Si vous refusez, aucune donnée de mesure n'est collectée.
+        Le site utilise Google Analytics pour mesurer sa fréquentation. Le script de Google n'est chargé qu'après
+        votre accord, donné ou refusé via le bandeau affiché à votre première visite ; si vous refusez, aucune donnée
+        de mesure n'est collectée. Vous pouvez changer d'avis à tout moment avec le lien « Gérer les cookies » en bas de page.
+      </p>
+
+      <h2>Services tiers chargés par le site</h2>
+      <p>
+        Pour s'afficher, les pages chargent des ressources hébergées chez des tiers, qui reçoivent l'adresse IP du visiteur :
+        Google Fonts (polices de caractères, Google), cdnjs (icônes Font Awesome, Cloudflare) et, sur certaines pages
+        projet, YouTube (vidéos, en mode nocookie).
       </p>
 
       <h2>Liens externes</h2>

@@ -6,7 +6,6 @@
   <title>Paul Lamouret | Projet</title>
   <meta name="description" content="Détail d'un projet de Paul Lamouret — Micro-entrepreneur : automatisation, vidéo, création graphique et gestion de projet.">
   <!-- Google tag (gtag.js) — Consent Mode v2 (RGPD / CNIL) -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-K46004C3VR"></script>
   <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
@@ -28,7 +27,7 @@
   } catch (e) {}
 
   gtag('js', new Date());
-  gtag('config', 'G-K46004C3VR', { 'anonymize_ip': true });
+  gtag('config', 'G-K46004C3VR');
   </script>
   <!-- Open Graph (mis à jour dynamiquement si partage) -->
   <meta property="og:type"        content="article">
@@ -42,7 +41,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@200;300;400;600&family=Roboto:wght@100;300;400;500&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
   <noscript><link href="https://fonts.googleapis.com/css2?family=Oswald:wght@200;300;400;600&family=Roboto:wght@100;300;400;500&display=swap" rel="stylesheet"></noscript>
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" integrity="sha384-/o6I2CkkWC//PSjvWC/eYN7l3xM3tJm8ZzVkCOfp//W05QcE3mlGskpoHB6XqI+B" crossorigin="anonymous" media="print" onload="this.media='all'">
-  <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"></noscript>
+  <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" integrity="sha384-/o6I2CkkWC//PSjvWC/eYN7l3xM3tJm8ZzVkCOfp//W05QcE3mlGskpoHB6XqI+B" crossorigin="anonymous"></noscript>
   <link rel="stylesheet" href="./css/style.css?v=1.1">
 </head>
 <body>
@@ -101,7 +100,7 @@
           return `<div class="detail-block detail-video">
             <div class="detail-video-wrap">
               <iframe src="${videoSrc}" title="${block.caption || 'Vidéo'}"
-                      allowfullscreen loading="lazy" frameborder="0"
+                      allowfullscreen loading="lazy" frameborder="0" referrerpolicy="strict-origin-when-cross-origin"
                       allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"></iframe>
             </div>
             ${block.caption ? `<span class="detail-caption" style="padding:0 0 0 0; display:block; margin-top:12px;">${block.caption}</span>` : ''}
@@ -362,7 +361,7 @@
       if (videos.length) work.video = videos;
 
       // Fil d'Ariane — dépend de la provenance (projects.html ou games.html)
-      const fromGames = (localStorage.getItem('projectSource') === 'games');
+      const fromGames = (lsGet('projectSource') === 'games');
       const breadcrumb = {
         '@context': 'https://schema.org',
         '@type': 'BreadcrumbList',
@@ -472,7 +471,7 @@
       e.preventDefault();
 
       // Vérifier d'où on venait
-      const source = localStorage.getItem('projectSource') || 'projects';
+      const source = lsGet('projectSource') || 'projects';
 
       if (source === 'games') {
         // Retour à games.html

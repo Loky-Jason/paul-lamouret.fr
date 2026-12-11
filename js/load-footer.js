@@ -25,7 +25,7 @@
       <span>All\u00e9e de Bellevue \u2014 94170 Le Perreux-sur-Marne</span>\
       <span>06 65 65 88 62</span>\
       <span>SIREN 132 947 250</span>\
-      <span>\u00a9 Paul Lamouret \u2014 <a href="mentions-legales.html">Mentions l\u00e9gales</a></span>\
+      <span>\u00a9 Paul Lamouret \u2014 <a href="mentions-legales.html">Mentions l\u00e9gales</a> \u00b7 <a href="#" data-cookie-settings>G\u00e9rer les cookies</a></span>\
     </div>\
   </footer>\
   <button id="back-to-top" aria-label="Retour en haut" title="Retour en haut">\
