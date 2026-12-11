@@ -2455,3 +2455,13 @@ h3:not(:where(.timeline-item-pro *, .expertise-block *)):hover {
 /* Précision demandée : titres des prestations en rouge orangé, seule l'étiquette du hero reste dorée */
 .service-item-title { color: var(--accent-red); }
 .hero-label { color: var(--gold-light); }
+
+/* Mobile : le hero laisse voir la photo au-dessus du texte et des boutons */
+@media (max-width: 768px) {
+  .hero {
+    min-height: calc(100svh - var(--navbar-h));
+    background-position: 47% top;
+  }
+  /* Le contact reste accessible via le menu : un seul bouton sur téléphone */
+  .hero-cta-contact { display: none; }
+}
